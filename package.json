@@ -1,0 +1,19 @@
+{
+  "name": "naveed-portfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/site.test.mjs",
+    "check": "node --check main.js",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
